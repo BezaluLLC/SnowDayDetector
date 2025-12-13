@@ -2,6 +2,7 @@
 using System.Net;
 using System.Net.Http;
 using Microsoft.Azure.Functions.Worker;
+using Microsoft.Azure.Functions.Worker.Extensions.Timer;
 using Microsoft.Extensions.Logging;
 
 namespace Bezalu.SnowDayDetector.API;
