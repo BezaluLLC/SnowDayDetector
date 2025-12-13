@@ -1,9 +1,0 @@
-{
-  "profiles": {
-    "Bezalu.SnowDayDetector.API": {
-      "commandName": "Project",
-      "commandLineArgs": "--port 7073",
-      "launchBrowser": false
-    }
-  }
-}
